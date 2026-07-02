@@ -1,11 +1,13 @@
 $kind: http-request
+name: Create Vehicle Safety Profile
 url: "{{baseUrl}}/vehicle/:id"
 method: POST
 headers:
   Content-Type: application/json
   Accept: application/json
 pathVariables:
-  id: "1002"
+  - key: id
+    value: "1002"
 body:
   type: json
   content: |-
